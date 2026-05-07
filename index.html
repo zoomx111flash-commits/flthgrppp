@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacked By Devil</title>
+    <style>
+        body {
+            margin: 0; padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1412744991712743454/1501990759086297168/0507_1.gif?ex=69fe1566&is=69fcc3e6&hm=48738bbd23d8075936d93047f9206c8895e5a3b47c2dfc8cbc6d6f15e94ca73c&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ff0000;
+            display: flex; justify-content: center; align-items: center;
+            height: 100vh; flex-direction: column; text-align: center;
+            overflow: hidden; /* لمنع ظهور شريط التمرير */
+        }
+
+        .image-container img {
+            width: 450px; /* تم تصغير العرض من 750 إلى 450 */
+            height: auto;
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7);
+        }
+
+        .info {
+            margin-top: 10px;
+            font-size: 1.1em; /* تم تصغير الخط قليلاً */
+            color: #ff0000;
+            text-shadow: 0px 0px 5px #ff0000;
+            letter-spacing: 2px;
+            white-space: pre-wrap;
+            line-height: 1.2;
+        }
+
+        .text {
+            margin-top: 10px;
+            font-size: 1.8em; /* تم تصغير الخط من 3em إلى 1.8em */
+            font-weight: bold;
+        }
+
+        .footer-text {
+            margin-top: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1353528260503539772/1447945724217135114/IMG_9475.png?ex=69fde78a&is=69fc960a&hm=a1f5599f9b3b34c281a56a036dab72d45ec4d55543f03c050b6629105c303d48&" alt="Discord Image">
+    </div>
+
+    <audio autoplay loop>
+        <source src="d7hh.MP3" type="audio/mpeg">
+    </audio>
+
+    <div class="text">Hacked By Devil & Vjsrh</div>
+    <div style="font-size: 1.2em; color: white;">سيرفركم مليان ثغرات</div>
+
+    <div class="info" id="ip-info">
+        <strong>IP:</strong> <span id="ip">Loading...</span> | 
+        <strong>City:</strong> <span id="city"></span><br>
+        <strong>Country:</strong> <span id="country"></span> | 
+        <strong>Org:</strong> <span id="org"></span>
+    </div>
+
+    <div class="footer-text">
+        GG : اما توردها مواريد الابطال ولا استرح وخل المراجل لأهلها<br>
+        <span style="color: white;">ديفل العم مسكر اي فم</span>
+    </div>
+
+    <script>
+        fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('ip').textContent = data.ip;
+            document.getElementById('city').textContent = data.city;
+            document.getElementById('country').textContent = data.country;
+            document.getElementById('org').textContent = data.org;
+        })
+        .catch(error => {
+            document.getElementById('ip-info').textContent = "Connection Secure - Data Hidden";
+        });
+    </script>
+
+</body>
+</html>
